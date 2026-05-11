@@ -1,0 +1,9 @@
+[build]
+  functions = "netlify/functions"
+  command = "npm run build"
+[dev]
+  functions = "netlify/functions"
+  # Start the local framework server using the project's dev script
+  command = "npm run dev"
+  # Vite in this project runs on port 3000, tell Netlify Dev to proxy that port
+  targetPort = 3000
